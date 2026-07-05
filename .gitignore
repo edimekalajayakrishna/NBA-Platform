@@ -1,1 +1,3 @@
-.env`n.env.*`n!.env.example
+.env
+.env.*
+!.env.example
