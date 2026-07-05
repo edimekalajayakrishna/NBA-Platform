@@ -1,0 +1,33 @@
+### Login
+
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email":"jk@gmail.com",
+    "password":"123456"
+}
+
+###
+
+### Create Customer
+
+POST http://localhost:5000/api/customers
+Content-Type: application/json
+
+{
+    "companyName":"OpenAI",
+    "contactPerson":"Sam Altman",
+    "email":"sam@openai.com",
+    "phone":"9876543210",
+    "industry":"AI",
+    "companySize":"Enterprise",
+    "renewalDate":"2026-12-31",
+    "notes":"Interested in Enterprise Plan"
+}
+
+###
+
+### Get Customers
+
+GET http://localhost:5000/api/customers

@@ -1,0 +1,30 @@
+### Register User
+
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "Jayakrishna",
+    "email": "jk@gmail.com",
+    "password": "123456",
+    "role": "admin"
+}
+###
+### Login
+
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+"email":"jk@gmail.com",
+"password":"123456"
+}
+
+### LOGOUT
+
+
+POST http://localhost:5000/api/auth/logout
+
+### Get Current User
+
+GET http://localhost:5000/api/auth/me
