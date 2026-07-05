@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if git diff --cached --name-only | grep -E '(^|/)(\.env|\.env\..+)$' >/dev/null 2>&1; then
+  echo 'Blocking commit: .env files are not allowed in commits.' >&2
+  exit 1
+fi
